@@ -1,0 +1,203 @@
+{
+  "Id": "inibuilds_global_jet",
+  "Name": "IniBuilds Global Jet",
+  "Vendor": "IniBuilds",
+  "MatchTitles": [
+    "IniBuilds Global Jet",
+    "Global Jet"
+  ],
+  "Variables": [
+    {
+      "Name": "L:SWITCH_TAWS_FLAPS",
+      "Unit": "number",
+      "Description": "TAWS flap inhibit switch toggle",
+      "Interpolate": true
+    },
+    {
+      "Name": "L:INI_FSCL_UNLATCH",
+      "Unit": "number",
+      "Description": "Flight spoiler lever toggle",
+      "Interpolate": true
+    },
+    {
+      "Name": "L:REV_THRUST_1",
+      "Unit": "number",
+      "Description": "Reverse thrust lever toggle (left)",
+      "Interpolate": true
+    },
+    {
+      "Name": "L:REV_THRUST_2",
+      "Unit": "number",
+      "Description": "Reverse thrust lever toggle (right)",
+      "Interpolate": true
+    },
+    {
+      "Name": "L:SWITCH_GEAR_DOWN_LOCK",
+      "Unit": "number",
+      "Description": "Gear down-lock release switch toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:TOGGLE_NOSE_STEER",
+      "Unit": "number",
+      "Description": "Nosewheel steering switch toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_PARKING_BRAKE",
+      "Unit": "number",
+      "Description": "Parking brake handle toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_FPV_CAGE_SWITCH",
+      "Unit": "number",
+      "Description": "FPV cage switch toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_HUD_COVER",
+      "Unit": "number",
+      "Description": "HUD cover toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:KNOB_ACP_NAV1_1",
+      "Unit": "number",
+      "Description": "ACP1 NAV1 volume increase",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:KNOB_ACP_NAV1_2",
+      "Unit": "number",
+      "Description": "ACP2 NAV1 volume increase",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:KNOB_ACP_NAV1_3",
+      "Unit": "number",
+      "Description": "ACP3 NAV1 volume increase",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:KNOB_ACP_NAV2_1",
+      "Unit": "number",
+      "Description": "ACP1 NAV2 volume increase",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:KNOB_ACP_NAV2_2",
+      "Unit": "number",
+      "Description": "ACP2 NAV2 volume increase",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:KNOB_ACP_NAV2_3",
+      "Unit": "number",
+      "Description": "ACP3 NAV2 volume increase",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:MAP_LIGHT_1",
+      "Unit": "number",
+      "Description": "Map light brightness increase (captain)",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:MAP_LIGHT_1_APT",
+      "Unit": "number",
+      "Description": "Map light beam aperture increase (captain)",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:MAP_LIGHT_1_BUTTON",
+      "Unit": "number",
+      "Description": "Map light color switch toggle (captain)",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:MAP_LIGHT_1_DEPLOY",
+      "Unit": "number",
+      "Description": "Map light vertical tilt increase (captain)",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:MAP_LIGHT_1_ROTATE",
+      "Unit": "number",
+      "Description": "Map light horizontal rotation increase (captain)",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:MAP_LIGHT_2",
+      "Unit": "number",
+      "Description": "Map light brightness increase (first officer)",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:MAP_LIGHT_2_APT",
+      "Unit": "number",
+      "Description": "Map light beam aperture increase (first officer)",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:MAP_LIGHT_2_BUTTON",
+      "Unit": "number",
+      "Description": "Map light color switch toggle (first officer)",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:MAP_LIGHT_2_DEPLOY",
+      "Unit": "number",
+      "Description": "Map light vertical tilt increase (first officer)",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:MAP_LIGHT_2_ROTATE",
+      "Unit": "number",
+      "Description": "Map light horizontal rotation increase (first officer)",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:PUSH_KNOB_ACP_NAV1_1",
+      "Unit": "number",
+      "Description": "ACP1 NAV1 receive toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:PUSH_KNOB_ACP_NAV1_2",
+      "Unit": "number",
+      "Description": "ACP2 NAV1 receive toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:PUSH_KNOB_ACP_NAV1_3",
+      "Unit": "number",
+      "Description": "ACP3 NAV1 receive toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:PUSH_KNOB_ACP_NAV2_1",
+      "Unit": "number",
+      "Description": "ACP1 NAV2 receive toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:PUSH_KNOB_ACP_NAV2_2",
+      "Unit": "number",
+      "Description": "ACP2 NAV2 receive toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:PUSH_KNOB_ACP_NAV2_3",
+      "Unit": "number",
+      "Description": "ACP3 NAV2 receive toggle",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:ROTARY_CVS_CPT",
+      "Unit": "number",
+      "Description": "HUD CVS contrast increase",
+      "Interpolate": false
+    }
+  ]
+}
