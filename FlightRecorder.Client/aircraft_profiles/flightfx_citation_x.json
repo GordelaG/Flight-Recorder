@@ -32,6 +32,12 @@
       "Interpolate": false
     },
     {
+      "Name": "L:switch_lights_recognition_antiCollision",
+      "Unit": "Number",
+      "Description": "Beacon (GND REC) Lights Toggle",
+      "Interpolate": false
+    },
+    {
       "Name": "L:VTX_VNAV_STATE",
       "Unit": "number",
       "Description": "Auto Pilot VNAV Mode Indicator LED",
