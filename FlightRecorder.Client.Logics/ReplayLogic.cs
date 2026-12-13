@@ -304,6 +304,9 @@ public class ReplayLogic : IReplayLogic, IDisposable
         RecordsUpdated?.Invoke(this, new(null, startState?.AircraftTitle, Records.Count));
     }
 
+    public double Rate => rate;
+    public bool IsRepeating => repeat;
+
     public void ChangeRate(double rate)
     {
         this.rate = rate;

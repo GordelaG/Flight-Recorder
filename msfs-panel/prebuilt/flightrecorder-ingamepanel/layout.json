@@ -1,0 +1,39 @@
+{
+    "content":  [
+                    {
+                        "path":  "html_ui/icons/toolbar/ICON_TOOLBAR_FLIGHTRECORDER.svg",
+                        "size":  531,
+                        "date":  134416282735974553
+                    },
+                    {
+                        "path":  "html_ui/InGamePanels/FlightRecorder/FlightRecorder.html",
+                        "size":  1518,
+                        "date":  134416282735954557
+                    },
+                    {
+                        "path":  "html_ui/InGamePanels/FlightRecorder/FlightRecorder.js",
+                        "size":  1730,
+                        "date":  134416282735959551
+                    },
+                    {
+                        "path":  "html_ui/InGamePanels/FlightRecorder/panel.css",
+                        "size":  2741,
+                        "date":  134416282735984557
+                    },
+                    {
+                        "path":  "html_ui/InGamePanels/FlightRecorder/panel.js",
+                        "size":  22126,
+                        "date":  134416290483647862
+                    },
+                    {
+                        "path":  "html_ui/Textures/Menu/toolbar/ICON_TOOLBAR_FLIGHTRECORDER.svg",
+                        "size":  531,
+                        "date":  134416282735964555
+                    },
+                    {
+                        "path":  "InGamePanels/InGamePanel_FlightRecorder.spb",
+                        "size":  703,
+                        "date":  134416282735979553
+                    }
+                ]
+}
