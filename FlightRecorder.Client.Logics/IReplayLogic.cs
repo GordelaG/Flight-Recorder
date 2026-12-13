@@ -26,6 +26,8 @@ public interface IReplayLogic
     bool StopReplay();
     void ChangeRate(double rate);
     void SetRepeat(bool repeat);
+    double Rate { get; }
+    bool IsRepeating { get; }
     void Unfreeze();
     void NotifyPosition(AircraftPositionStruct? value);
 

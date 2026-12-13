@@ -158,6 +158,8 @@
         autoRecordEnabledToast: 'Gravação automática abaixo de {alt} ATIVADA',
         autoRecordDisabledToast: 'Gravação automática por altitude DESATIVADA',
         autoRecordSetToast: 'Altitude de gravação automática definida para {alt}',
+        startWithSimTitle: 'Iniciar com o MSFS',
+        startWithSimDesc: 'Inicia o Flight Recorder minimizado com o simulador (adiciona ao exe.xml).',
         stayOnTopTitle: 'Sempre Visível (Stay on Top)',
         stayOnTopDesc: 'Mantém o Flight Recorder fixado por cima de outras janelas e do simulador.',
         stayOnTopActiveToast: 'Stay on Top: Ativado',

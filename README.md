@@ -139,3 +139,15 @@ Contribuições são bem-vindas! Sinta-se à vontade para abrir uma [Issue](http
 ## 📄 Licença
 
 Distribuído sob a licença **MIT**. Consulte o arquivo [LICENSE](LICENSE) para obter mais informações.
+
+---
+
+## VR panel (MSFS toolbar)
+
+A panel in the simulator's toolbar, usable in VR: tape-recorder controls (record, play, pause, stop, rewind, fast forward), a timeline that can be dragged during a replay, speed, repeat, trim, save and load. Flight Recorder must be running on the same PC; the panel can also be tried in a desktop browser at http://127.0.0.1:39127/.
+
+- Confirmations are asked in the panel, never in a Windows dialog.
+- "Start with MSFS" (Settings) adds the application to the simulator's `exe.xml`, keeping a copy of the previous file.
+- Flight Recorder closes itself when the simulator is closed, saving an unsaved recording first.
+
+To install, publish the application (`dotnet publish FlightRecorder.Client -c Release -r win-x64 --self-contained true -o artifacts\FlightRecorder`), run `powershell -ExecutionPolicy Bypass -File scripts\Build-MsfsPanel.ps1`, and copy `artifacts\msfs-panel\flightrecorder-ingamepanel` into the Community folder.

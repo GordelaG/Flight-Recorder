@@ -347,3 +347,5 @@ healthchecksdb
 
 # Python stuff
 **/venv/**
+
+artifacts/

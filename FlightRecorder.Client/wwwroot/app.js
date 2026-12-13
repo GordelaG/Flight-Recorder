@@ -221,6 +221,7 @@
     textSavedFolderPath: document.getElementById('textSavedFolderPath'),
     btnOpenSettingsFolder: document.getElementById('btnOpenSettingsFolder'),
     toggleStayOnTopSettings: document.getElementById('toggleStayOnTopSettings'),
+    toggleStartWithSim: document.getElementById('toggleStartWithSim'),
     toggleAutoRecordAltitude: document.getElementById('toggleAutoRecordAltitude'),
     autoRecordStatusBadge: document.getElementById('autoRecordStatusBadge'),
     autoRecordToggleText: document.getElementById('autoRecordToggleText'),
@@ -702,6 +703,10 @@
     if (el.toggleStayOnTopSettings) {
       el.toggleStayOnTopSettings.checked = !!state.settings.stayOnTop;
     }
+    if (el.toggleStartWithSim) {
+      el.toggleStartWithSim.checked = !!state.settings.startWithSim;
+      el.toggleStartWithSim.disabled = state.settings.startWithSimAvailable === false;
+    }
     const isAutoRecord = state.settings.autoRecordBelowAltitude !== false;
     const threshold = Math.max(1000, Math.min(15000, state.settings.autoRecordAltitudeThreshold || 6000));
     const formattedAlt = threshold.toLocaleString(curLang === 'pt-BR' ? 'pt-BR' : 'en-US') + ' ft';
@@ -956,6 +961,9 @@
       case 'stateUpdate':
         Object.assign(state, msg.payload);
         render();
+        // Speed and repeat can also be changed from the in-simulator panel.
+        if (msg.payload?.speed !== undefined && el.speedLabel) el.speedLabel.textContent = `x${state.speed}`;
+        if (msg.payload?.repeat !== undefined) el.btnRepeat?.classList.toggle('active', state.repeat);
         break;
 
       case 'telemetryUpdate':
@@ -1017,7 +1025,9 @@
             hudTranslucent: !!msg.payload.hudTranslucent,
             autoRecordBelowAltitude: msg.payload.autoRecordBelowAltitude !== false,
             autoRecordAltitudeThreshold: msg.payload.autoRecordAltitudeThreshold ?? 6000,
-            theme: msg.payload.theme || 'dark'
+            theme: msg.payload.theme || 'dark',
+            startWithSim: !!msg.payload.startWithSim,
+            startWithSimAvailable: !!msg.payload.startWithSimAvailable
           };
           renderSettings();
         }
@@ -1524,6 +1534,10 @@
       showToast(e.target.checked
         ? (window.i18n ? i18n.t('settings.hotkeysEnabledToast') : 'Global shortcuts enabled in MSFS!')
         : (window.i18n ? i18n.t('settings.hotkeysDisabledToast') : 'Global shortcuts disabled.'));
+    });
+
+    el.toggleStartWithSim?.addEventListener('change', (e) => {
+      sendToHost('setStartWithSim', { enabled: e.target.checked });
     });
 
     el.toggleStayOnTopSettings?.addEventListener('change', (e) => {

@@ -38,7 +38,8 @@ public partial class MainWindow : BaseWindow
     private readonly AutoUpdateService autoUpdateService;
     private readonly IStorageLogic storageLogic;
     private readonly ISettingsLogic settingsLogic;
-    private readonly IDialogLogic dialogLogic;
+    private readonly DialogLogic dialogLogic;
+    private readonly SimAutoStartLogic simAutoStartLogic;
     private readonly string currentVersion;
 
     private IntPtr Handle;
@@ -68,7 +69,7 @@ public partial class MainWindow : BaseWindow
         AutoUpdateService autoUpdateService,
         IStorageLogic storageLogic,
         ISettingsLogic settingsLogic,
-        IDialogLogic dialogLogic
+        DialogLogic dialogLogic
     ) : base(orchestrator.ThreadLogic, orchestrator.StateMachine, orchestrator.ViewModel, orchestrator.ReplayLogic)
     {
         InitializeComponent();
@@ -101,6 +102,7 @@ public partial class MainWindow : BaseWindow
         DataContext = viewModel;
         currentVersion = versionLogic.GetVersion();
         Title = $"Flight Recorder {currentVersion}";
+        simAutoStartLogic = new SimAutoStartLogic(SimAutoStartLogic.FindSimFolders(), Environment.ProcessPath!);
     }
 
     protected override async Task Window_LoadedAsync(object sender, RoutedEventArgs e)
@@ -119,6 +121,8 @@ public partial class MainWindow : BaseWindow
 
         InitializeConnector();
         await shortcutKeyLogic.RegisterAsync(Handle);
+        StartPanelServer();
+        StartSimExitWatcher();
 
         autoRecordBelowAltitude = await settingsLogic.GetAutoRecordBelowAltitudeAsync();
         autoRecordAltitudeThreshold = await settingsLogic.GetAutoRecordAltitudeThresholdAsync();
@@ -559,6 +563,14 @@ public partial class MainWindow : BaseWindow
                     });
                     break;
 
+                case "setStartWithSim":
+                    if (root.TryGetProperty("enabled", out var startWithSimProp))
+                    {
+                        SetStartWithSim(startWithSimProp.GetBoolean());
+                        await SendSettingsToWebAsync();
+                    }
+                    break;
+
                 case "openReplayHud":
                     _ = Dispatcher.Invoke(async () => await OpenReplayHudAsync());
                     break;
@@ -907,6 +919,7 @@ public partial class MainWindow : BaseWindow
                 if (stateMachine.CurrentState == StateMachine.State.End)
                 {
                     shortcutKeyLogic.Unregister(Handle);
+                    panelServer?.Dispose();
                     Application.Current?.Shutdown();
                 }
             }
@@ -1005,6 +1018,19 @@ public partial class MainWindow : BaseWindow
                 logger.LogError(ex, "Cannot export file.");
                 MessageBox.Show("Flight Recorder cannot write the file to disk.\nPlease make sure the folder is accessible, and the file is not locked.", "Flight Recorder", MessageBoxButton.OK, MessageBoxImage.Error);
             }
+        }
+    }
+
+    private void SetStartWithSim(bool enabled)
+    {
+        try
+        {
+            simAutoStartLogic.SetEnabled(enabled);
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or System.Xml.XmlException)
+        {
+            logger.LogError(ex, "Cannot update exe.xml!");
+            MessageBox.Show($"Flight Recorder cannot update the exe.xml file of the simulator.\n{ex.Message}", "Flight Recorder", MessageBoxButton.OK, MessageBoxImage.Error);
         }
     }
 
@@ -1134,7 +1160,9 @@ public partial class MainWindow : BaseWindow
                     autoRecordBelowAltitude = autoRecordBelowAltitude,
                     autoRecordAltitudeThreshold = autoRecordAltitudeThreshold,
                     language = currentLanguage,
-                    theme = theme
+                    theme = theme,
+                    startWithSim = simAutoStartLogic.IsEnabled(),
+                    startWithSimAvailable = simAutoStartLogic.IsAvailable
                 }
             });
         }
