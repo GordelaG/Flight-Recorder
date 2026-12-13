@@ -61,3 +61,5 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+# Ready-made MSFS package: layout.json records the exact size of each file, so no line ending conversion.
+msfs-panel/prebuilt/flightrecorder-ingamepanel/** -text

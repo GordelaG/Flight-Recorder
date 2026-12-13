@@ -150,4 +150,6 @@ A panel in the simulator's toolbar, usable in VR: tape-recorder controls (record
 - "Start with MSFS" (Settings) adds the application to the simulator's `exe.xml`, keeping a copy of the previous file.
 - Flight Recorder closes itself when the simulator is closed, saving an unsaved recording first.
 
-To install, publish the application (`dotnet publish FlightRecorder.Client -c Release -r win-x64 --self-contained true -o artifacts\FlightRecorder`), run `powershell -ExecutionPolicy Bypass -File scripts\Build-MsfsPanel.ps1`, and copy `artifacts\msfs-panel\flightrecorder-ingamepanel` into the Community folder.
+To install the panel, copy the ready-made folder `msfs-panel\prebuilt\flightrecorder-ingamepanel` into the MSFS Community folder and restart the simulator. The application is published with `dotnet publish FlightRecorder.Client -c Release -r win-x64 --self-contained true -o artifacts\FlightRecorder`.
+
+After changing anything in `msfs-panel`, run `powershell -ExecutionPolicy Bypass -File scripts\Build-MsfsPanel.ps1` and replace the ready-made folder with `artifacts\msfs-panel\flightrecorder-ingamepanel`.
