@@ -62,6 +62,12 @@
       "Interpolate": false
     },
     {
+      "Name": "L:SW_SOV_BUS_TIE_CONN",
+      "Unit": "Bool",
+      "Description": "ELEC_BUS_TIE_CLOSED",
+      "Interpolate": false
+    },
+    {
       "Name": "L:SW_SOV_CONFIG_SOUND_ANC",
       "Unit": "Bool",
       "Description": "Headset ON/OFF",
@@ -71,6 +77,30 @@
       "Name": "L:SW_SOV_CONTROL_LOCK",
       "Unit": "Bool",
       "Description": "Control Lock ON/OFF",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:SW_SOV_ELEC_AVN_1",
+      "Unit": "Bool",
+      "Description": "ELE_L_AVN_OFF",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:SW_SOV_ELEC_CABIN_PWR",
+      "Unit": "number",
+      "Description": "ELEC_INT_OFF",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:SW_SOV_ELEC_ELEC_L",
+      "Unit": "Bool",
+      "Description": "ELEC_L_ELEC_EMER",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:SW_SOV_ELEC_TRU_1",
+      "Unit": "Bool",
+      "Description": "ELEC_L_TRU_OFF",
       "Interpolate": false
     },
     {

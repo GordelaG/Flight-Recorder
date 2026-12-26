@@ -1,0 +1,107 @@
+{
+  "Id": "inibuilds_a380",
+  "Name": "IniBuilds A380",
+  "Vendor": "IniBuilds",
+  "MatchTitles": [
+    "IniBuilds A380",
+    "A380"
+  ],
+  "Variables": [
+    {
+      "Name": "L:INI_show_airports",
+      "Unit": "number",
+      "Description": "A380 EFIS Captain ARPT Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_show_airports2",
+      "Unit": "number",
+      "Description": "A380 EFIS First Officer ARPT Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_show_constraints",
+      "Unit": "number",
+      "Description": "A380 EFIS Captain CSTR Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_show_constraints2",
+      "Unit": "number",
+      "Description": "A380 EFIS First Officer CSTR Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_show_fixes",
+      "Unit": "number",
+      "Description": "A380 EFIS Captain WPT Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_show_fixes2",
+      "Unit": "number",
+      "Description": "A380 EFIS First Officer WPT Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_show_ndbs",
+      "Unit": "number",
+      "Description": "A380 EFIS Captain NDB Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_show_ndbs2",
+      "Unit": "number",
+      "Description": "A380 EFIS First Officer NBD Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_show_vors",
+      "Unit": "number",
+      "Description": "A380 EFIS Captain VOR.D Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_show_vors2",
+      "Unit": "number",
+      "Description": "A380 EFIS First Officer VOR.D Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_TCAS_ON_CPT",
+      "Unit": "number",
+      "Description": "A380 EFIS Captain TRAF Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_TCAS_ON_FO",
+      "Unit": "number",
+      "Description": "A380 EFIS First Officer TRAF Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_TERR_ON_CAPT",
+      "Unit": "number",
+      "Description": "A300 EFIS Captain TERR Button Light",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_TERR_ON_FO",
+      "Unit": "number",
+      "Description": "A380 EFIS First Officer TERR Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_WXR_ON",
+      "Unit": "number",
+      "Description": "A380 EFIS Captain WX Button Light ON",
+      "Interpolate": false
+    },
+    {
+      "Name": "L:INI_WXR2_ON",
+      "Unit": "number",
+      "Description": "A380 EFIS First Officer WX Button Light ON",
+      "Interpolate": false
+    }
+  ]
+}

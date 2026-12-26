@@ -86,6 +86,12 @@
       "Interpolate": false
     },
     {
+      "Name": "L:CM1_ctrl_range_knob1",
+      "Unit": "number",
+      "Description": "MD82 MFD1 Range 10",
+      "Interpolate": false
+    },
+    {
       "Name": "L:CM1_FMS_exec_adv1",
       "Unit": "number",
       "Description": "LFMS EXEC LED",
