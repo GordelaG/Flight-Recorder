@@ -1,0 +1,17 @@
+{
+  "Id": "sim_tech_bac_jet_provost_t4",
+  "Name": "Sim-Tech BAC Jet Provost T4",
+  "Vendor": "Sim-Tech",
+  "MatchTitles": [
+    "Sim-Tech BAC Jet Provost T4",
+    "BAC Jet Provost T4"
+  ],
+  "Variables": [
+    {
+      "Name": "L:T4_Dimmer_Adjust",
+      "Unit": "number",
+      "Description": "Instrument Panel Lighting Dimmer Decrease",
+      "Interpolate": false
+    }
+  ]
+}
