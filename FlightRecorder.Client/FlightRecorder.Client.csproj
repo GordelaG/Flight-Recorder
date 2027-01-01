@@ -65,6 +65,8 @@
     <Content Include="wwwroot\**">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+    <!-- The in-simulator panel, also served on this PC to try it in a browser. -->
+    <None Include="..\msfs-panel\web\*" Link="panel\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="aircraft_profiles\**">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>

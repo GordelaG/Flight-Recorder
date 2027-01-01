@@ -158,6 +158,8 @@
         autoRecordEnabledToast: 'Enregistrement auto sous {alt} ACTIVÉ',
         autoRecordDisabledToast: 'Enregistrement auto par altitude DÉSACTIVÉ',
         autoRecordSetToast: 'Altitude de déclenchement auto définie sur {alt}',
+        startWithSimTitle: 'Démarrer avec MSFS',
+        startWithSimDesc: 'Lance Flight Recorder réduit avec le simulateur (ajoute une entrée à exe.xml).',
         stayOnTopTitle: 'Toujours Visible (Stay on Top)',
         stayOnTopDesc: 'Garde Flight Recorder épinglé au-dessus des autres fenêtres et du simulateur.',
         stayOnTopActiveToast: 'Stay on Top : Activé',
